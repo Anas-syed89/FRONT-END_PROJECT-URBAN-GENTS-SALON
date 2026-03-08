@@ -1,0 +1,469 @@
+@media only screen and (max-width: 1055px) {
+
+    .navBar .leftNav {
+    gap: 10px;
+    }
+
+    .navBar .leftNav .logo {
+    height: 65px;
+    margin: 3px;
+    }
+
+    .navBar .leftNav .navList {
+        gap: 10px;
+    }
+
+    .banner .subSection .text .txtBig {
+        font-size: 36px;
+    }
+
+    .banner .subSection .text .txtSmall {
+        font-size: 16px;
+    }
+
+    .aboutUs {
+        height: auto;
+        flex-direction: column-reverse;
+    }
+
+    .aboutUs .leftSide {
+        margin: 10px 0;
+    }
+
+    .aboutUs .rightSide {
+        width: 78%;
+    }
+
+    .aboutUs .rightSide h2 {
+        font-size: 2em;
+        text-align: center;
+    }
+
+    .aboutUs .rightSide p {
+        font-size: 14px;
+    }
+
+    .services .title {
+        font-size: 2em;
+    }
+
+    .contactUs {
+        height: 583px;
+    }
+
+    .contactUs .title {
+        padding-top: 30px;
+        font-size: 2em;
+    }
+
+    .contactUs .form .formInput {
+        width: 80%;
+        padding: 4px 2px;
+        font-size: 17px;
+        margin: 10px 0;
+    }
+
+    footer {
+        padding: 22px;
+    }
+
+    footer .brand {
+        height: 70px;
+        width: 70px;
+    }
+
+    footer h3 {
+        font-size: 19px;
+    }
+
+    footer h3 span {
+        font-size: 32px;
+    }
+}
+
+
+@media only screen and (max-width: 940px) {
+
+        .modalWindow,
+    .viewMoreDetail {
+        width: 90%;  
+        height: auto;
+        padding: 15px;
+        top: 10%;     
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .modalWindow h2,
+    .viewMoreDetail h2 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .modalWindow h4,
+    .viewMoreDetail h4 {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .modalWindow p,
+    .viewMoreDetail p {
+        font-size: 14px;
+        line-height: 1.5em;
+    }
+
+    .modalWindow .closedBtn,
+    .viewMoreDetail .offModelBox,
+    .viewMoreDetail .btns .button {
+        font-size: 14px;
+        padding: 6px 14px;
+    }
+
+    .navBar {
+        background: none;
+    }
+
+    .navList {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 70vh;
+        background: #444;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        transform: translateY(-100%);
+        transition: transform 0.4s ease;
+        z-index: 1000;
+    }
+
+    .navList.show {
+        transform: translateY(0);
+    }
+
+    .leftNav {
+        gap: 5px;
+    }
+
+    .menuBtn {
+        display: block;
+        position: fixed;
+        top: 24px;
+        right: 20px;
+    }
+
+    .rightNav {
+        flex-direction: row;  
+        width: 100%;
+        margin-top: 70px;
+        padding: 0 20px;
+        gap: 5px;
+    }
+
+    .rightNav #inputSearch {
+        width: 85%;   
+    }
+
+    .banner .subSection .text {
+        width: 90%;
+    }
+
+    .banner .subSection .text .txtBig {
+        font-size: 28px; 
+    }
+
+    .banner .subSection .text .txtSmall {
+        font-size: 14px; 
+    }
+
+    .banner .subSection .buttons .btn {
+        padding: 6px 14px; 
+        font-size: 14px;
+        margin: 5px 2px;
+    }
+
+    .aboutUs {
+        padding: 20px;
+    }
+
+    .aboutUs .leftSide,
+    .aboutUs .rightSide {
+        width: 90%;
+    }
+
+    .aboutUs .rightSide h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .aboutUs .rightSide p {
+        font-size: 14px;
+    }
+
+    .aboutUs .rightSide .aboutUsBtn {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+
+    .services .servicesParent {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .services .servicesParent .servicesChild .servicesContent {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .contactUs .form {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    .contactUs .form .formInput,
+    .contactUs .form textarea,
+    .contactUs .form .btnSubmit {
+        width: 100%;
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .contactUs .form .btnSubmit {
+        padding: 8px 16px;
+        font-size: 15px;
+    }
+
+    footer {
+        padding: 20px;
+    }
+
+    footer h3 {
+        font-size: 18px;
+    }
+
+    footer h3 span {
+        font-size: 28px;
+    }
+}
+
+
+
+@media only screen and (max-width: 480px) {
+
+    .modalWindow,
+    .viewMoreDetail {
+        width: 95%;
+        padding: 12px;
+        top: 8%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .modalWindow h2,
+    .viewMoreDetail h2 {
+        font-size: 18px;
+    }
+
+    .modalWindow h4,
+    .viewMoreDetail h4 {
+        font-size: 14px;
+    }
+
+    .modalWindow p,
+    .viewMoreDetail p {
+        font-size: 13px;
+    }
+
+    .modalWindow .closedBtn,
+    .viewMoreDetail .offModelBox,
+    .viewMoreDetail .btns .button {
+        font-size: 13px;
+        padding: 5px 12px;
+    }
+
+    .banner .subSection .text .txtBig {
+        font-size: 22px;
+    }
+
+    .banner .subSection .text .txtSmall {
+        font-size: 12px;
+    }
+
+    .banner .subSection .buttons .btn {
+        padding: 5px 12px;
+        font-size: 13px;
+        margin: 4px 2px;
+    }
+
+    .aboutUs .rightSide h2 {
+        font-size: 20px;
+    }
+
+    .aboutUs .rightSide p {
+        font-size: 13px;
+    }
+
+    .aboutUs .rightSide .aboutUsBtn,
+    .viewMoreDetail .btns .button,
+    .viewMoreDetail .offModelBox {
+        padding: 5px 12px;
+        font-size: 13px;
+    }
+
+    .viewMoreDetail h2 {
+        font-size: 16px;
+    }
+
+    .viewMoreDetail p {
+        font-size: 12px;
+    }
+
+    .rightNav {
+        flex-direction: column;
+        position: fixed;
+        top: 25px;
+        left: 10px;
+    }
+
+
+    .services .servicesParent .servicesChild {
+        width: 90%;
+        margin: 8px 0;
+    }
+
+    .services .servicesParent .servicesChild .servicesContent {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .contactUs .form .formInput,
+    .contactUs .form textarea {
+        font-size: 13px;
+        padding: 6px;
+    }
+
+    .contactUs .form .btnSubmit {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+
+    footer h3 {
+        font-size: 16px;
+    }
+
+    footer h3 span {
+        font-size: 24px;
+    }
+
+    footer .textFooter {
+        font-size: 12px;
+    }
+}
+
+
+
+@media only screen and (max-width: 360px) {
+
+        .modalWindow,
+    .viewMoreDetail {
+        width: 98%;
+        padding: 10px;
+        top: 5%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .modalWindow h2,
+    .viewMoreDetail h2 {
+        font-size: 16px;
+    }
+
+    .modalWindow h4,
+    .viewMoreDetail h4 {
+        font-size: 13px;
+    }
+
+    .modalWindow p,
+    .viewMoreDetail p {
+        font-size: 12px;
+    }
+
+    .modalWindow .closedBtn,
+    .viewMoreDetail .offModelBox,
+    .viewMoreDetail .btns .button {
+        font-size: 12px;
+        padding: 4px 10px;
+    }
+
+    .banner .subSection .text .txtBig {
+        font-size: 18px;
+    }
+
+    .banner .subSection .text .txtSmall {
+        font-size: 11px;
+    }
+
+    .banner .subSection .buttons .btn {
+        padding: 4px 10px;
+        font-size: 12px;
+        margin: 3px 2px;
+    }
+
+    .aboutUs .rightSide h2 {
+        font-size: 18px;
+    }
+
+    .aboutUs .rightSide p {
+        font-size: 12px;
+    }
+
+    .aboutUs .rightSide .aboutUsBtn,
+    .viewMoreDetail .btns .button,
+    .viewMoreDetail .offModelBox {
+        padding: 4px 10px;
+        font-size: 12px;
+    }
+
+    .viewMoreDetail h2 {
+        font-size: 14px;
+    }
+
+    .viewMoreDetail p {
+        font-size: 11px;
+    }
+
+    .services .servicesParent .servicesChild {
+        width: 95%;
+        margin: 6px 0;
+    }
+
+    .services .servicesParent .servicesChild .servicesContent {
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    .contactUs .form .formInput,
+    .contactUs .form textarea {
+        font-size: 12px;
+        padding: 5px;
+    }
+
+    .contactUs .form .btnSubmit {
+        padding: 5px 10px;
+        font-size: 13px;
+    }
+
+    footer h3 {
+        font-size: 14px;
+    }
+
+    footer h3 span {
+        font-size: 22px;
+    }
+
+    footer .textFooter {
+        font-size: 11px;
+    }
+}
